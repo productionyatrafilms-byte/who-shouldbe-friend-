@@ -6,6 +6,7 @@
 @font-face { font-family: "Baloo Bhai"; src: url("../../fonts/BalooBhai2-Variable.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
 @font-face { font-family: "Allan"; src: url("../../fonts/Allan-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Abhaya Libre"; src: url("../../fonts/AbhayaLibre-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Lilita One"; src: url("../../fonts/LilitaOne-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Momo Trust Display"; src: url("../../fonts/MomoTrustDisplay-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 
 :root {
@@ -33,6 +34,9 @@ a { color: inherit; text-decoration: none; }
 button { border: 0; padding: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
 
 .english, .hindi, .gujrati { display: inline; }
+
+/* English text: mixed-case font (the display fonts used on the parents are caps-only) */
+.english { font-family: "Lilita One", cursive; font-weight: 400; text-transform: none; }
 
 /* Hindi and Gujarati text: Baloo family, bold */
 .hindi { font-family: "Baloo", sans-serif; font-weight: 800; }
@@ -217,6 +221,8 @@ button { border: 0; padding: 0; background: none; font: inherit; color: inherit;
 }
 
 .nav-line { display: block; }
+/* Lilita One is wider than Allan: smaller English size so the text stays inside the pill */
+.nav-pill-text .english { font-size: 1.5vw; }
 .nav-line .hindi, .nav-line .gujrati { font-size: 1.4vw; position: relative; top: -0.1146vw; }
 
 /* Baloo sits low in its line box: lift Hindi / Gujarati so they look vertically centred */

@@ -72,6 +72,9 @@
     transition: clip-path 1s var(--ease) 0.2s;
 }
 
+/* Lilita One is wider than Bangers: smaller size so the Types label stops short of the Virtues icon */
+.menu-label .english { font-size: 2.1vw; }
+
 .menu-label-text { display: block; transition: transform 1s var(--ease) 0.2s; }
 
 /* only the words react to the pointer: the label box is much wider than its text and would cover the neighbouring icon */

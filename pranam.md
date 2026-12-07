@@ -7,7 +7,7 @@ Base template: `basic-template.html` - content goes in `.main-container > .stage
 **STATUS: built**
 
 ## What is different from the Aparigrah page
-- **Background is this project's own**: `page-bg` = `background.jpg` + the white `.frame-border`. Aparigrah's decoration (grain, rings, dots, plus signs, its own frame, `bg.png`) is NOT used.
+- **Background is this project's own**: `page-bg` = `background.png` + the white `.frame-border`. Aparigrah's decoration (grain, rings, dots, plus signs, its own frame, `bg.png`) is NOT used.
 - Aparigrah's stage was 1920x1027 starting at frame y=29.22, so every vertical % is converted: `top% = (29.22 + top_a/100 * 1027) / 1080 * 100`. Left and width % are unchanged.
 - Text comes from `assets/js/data.js` (`pranam.title`, `pranam.home`), not hard-coded.
 

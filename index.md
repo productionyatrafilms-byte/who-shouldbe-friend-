@@ -14,7 +14,7 @@ to: who.html, types.html, virtues.html (menu buttons)
 Frames 13-684 (intro) and 7-2 (menu) are two STATES of one page. Toggle class: `body.is-intro`. The intro plays once per session (sessionStorage `introSeen`); later visits show the menu state directly. Trigger and timing are not in the Figma data (get_motion_context returned nothing) - the hands high-five when the pointer enters `.hover-zone` over the characters (also touch/click), 0.9s ease; stays high-fived afterwards.
 
 ## 0. Assets
-`background.jpg`, `char-{grandma,boy,girl}-{start,end}.png` (rendered from the Figma vector layers incl. masks, 2x), `icon-home.png`, `menu-ring.png`, `menu-who.png`, `menu-types.png`, `menu-virtues.png`. Fonts: Luckiest Guy (title), Bangers (menu labels), Baloo 2 (lang).
+`background.png`, `char-{grandma,boy,girl}-{start,end}.png` (rendered from the Figma vector layers incl. masks, 2x), `icon-home.png`, `menu-ring.png`, `menu-who.png`, `menu-types.png`, `menu-virtues.png`. Fonts: Luckiest Guy (title), Bangers (menu labels), Baloo 2 (lang).
 
 ## 3. Frame 13-684 - intro state
   3.1 characters start poses: grandma (1420,148.5), boy (888,404.5), girl (1525.5,535.5)

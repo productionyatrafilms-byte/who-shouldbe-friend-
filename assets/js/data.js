@@ -22,8 +22,9 @@ var SITE_DATA = {
       hi: "आपका दोस्त\nकौन होना चाहिए?",
       gj: "તમારો મિત્ર\nકોણ હોવો જોઈએ?",
     },
+
     types: {
-      en: "Different\ntypes of Friends",
+      en: "Different\nTypes of Friends",
       hi: "विभिन्न प्रकार\nके मित्र ",
       gj: "વિવિધ પ્રકારના\nમિત્રો",
     },
@@ -36,9 +37,9 @@ var SITE_DATA = {
 
   index: {
     title: {
-      en: "Who Should\nBe Your \nFriend?",
-      hi: "आपका दोस्त\nकौन होना \nचाहिए?",
-      gj: "તમારો મિત્ર\nકોણ હોવો \nજોઈએ?",
+      en: "Who Should\nBe Your Friend?",
+      hi: "आपका दोस्त\nकौन होना चाहिए?",
+      gj: "તમારો મિત્ર\nકોણ હોવો જોઈએ?",
     },
   },
   who: {
@@ -51,12 +52,12 @@ var SITE_DATA = {
     text: {
       en: "We are shaped by the company we keep. When we are surrounded by good company, we thrive in all areas of life, while bad company leads to failure",
       hi: "हमारा जीवन हमारी संगति से आकार लेता है। जब हम अच्छी संगति में रहते हैं, तो जीवन के सभी क्षेत्रों में प्रगति करते हैं, जबकि बुरी संगति असफलता की ओर ले जाती है।",
-      gj: "આપણા જીવનને આપણી સંગત આકાર આપે છે. જ્યારે આપણે સારી સંગતમાં રહીએ છીએ, ત્યારે જીવનના તમામ ક્ષેત્રોમાં પ્રગતિ કરીએ છીએ, જ્યારે ખરાબ સંગત નિષ્ફળતા તરફ દોરી જાય છે.",
+      gj: "સંગત આકાર આપે છે. જ્યારે આપણે સારી સંગતમાં રહીએ છીએ, ત્યારે જીવનના તમામ ક્ષેત્રોમાં પ્રગતિ કરીએ છીએ, જ્યારે ખરાબ સંગત નિષ્ફળતા તરફ દોરી જાય છે.",
     },
   },
   types: {
     listTitle: {
-      en: "Different types of Friends",
+      en: "Different Types of Friends",
       hi: "विभिन्न प्रकार के मित्र ",
       gj: "વિવિધ પ્રકારના મિત્રો",
     },
@@ -87,7 +88,7 @@ var SITE_DATA = {
             image: "types/service/2.jpg",
             text: {
               en: "Having such a friend helps us gain similar virtues by being with him.",
-              hi: "ऐसा मित्र होने से उसके साथ रहकर हममें भी उसके जैसे गुण विकसित होते हैं।",
+              hi: "ऐसा मित्र होने से उसके साथ रहकर हममें भी उसके जैसे गुण विकसित होते हैं। ",
               gj: "આવા મિત્રની સાથે રહેવાથી આપણામાં પણ તેના જેવા ગુણો વિકસે છે.",
             },
           },
@@ -142,9 +143,9 @@ var SITE_DATA = {
           {
             image: "types/satsang/1.jpg",
             text: {
-              en: "Satsang means going to\nSadhu - Sadhviji Bhagwant\nand understanding new concepts or listening to\nthe teachings of Jainism.",
-              hi: "सत्संग का अर्थ है साधु-साध्वीजी भगवंत के पास जाना और नई बातें समझना या जैन धर्म की शिक्षाएँ सुनना।",
-              gj: "સત્સંગ એટલે સાધુ-સાધ્વીજી ભગવંત પાસે જવું અને નવી વાતો સમજવી અથવા જૈન ધર્મના ઉપદેશો સાંભળવા.",
+              en: "Satsang means going to\nSadhu-Sadhviji Bhagwant,\ngaining new knowledge, or listening to\nthe teachings of Jainism.",
+              hi: "सत्संग का अर्थ है साधु-साध्वीजी भगवंत के पास जाना और नया ज्ञान प्राप्त करना या जैन धर्म के उपदेश सुनना।",
+              gj: "સત્સંગ એટલે સાધુ-સાધ્વીજી ભગવંત પાસે જવું અને નવું જ્ઞાન મેળવવું અથવા જૈન ધર્મના ઉપદેશ સાંભળવા.",
             },
           },
           {
@@ -157,26 +158,27 @@ var SITE_DATA = {
           },
           {
             image: "types/satsang/3.jpg",
+
             text: {
               en: "Satsang helps us to reduce our anger, stubbornness, increase our patience, humility etc.",
-              hi: "सत्संग हमें क्रोध और हठ कम करने तथा धैर्य, नम्रता आदि बढ़ाने में मदद करता है।",
-              gj: "સત્સંગ આપણને ગુસ્સો અને જીદ ઘટાડવામાં તથા ધીરજ, નમ્રતા વગેરે વધારવામાં મદદ કરે છે.",
+              hi: "सत्संग हमारे क्रोध और ज़िद को कम करने तथा धैर्य, विनम्रता आदि बढ़ाने में मदद करता है।",
+              gj: "સત્સંગ આપણને ગુસ્સો અને જીદ ઘટાડવા તથા ધૈર્ય, નમ્રતા વગેરે વધારવામાં મદદ કરે છે.",
             },
           },
           {
             image: "types/satsang/4.jpg",
             text: {
-              en: "Sadhu - Sadhviji Bhagwant's are our Soul's doctor. Their teaching helps us a lot to become happy in our life.",
-              hi: "साधु-साध्वीजी भगवंत हमारी आत्मा के चिकित्सक हैं। उनकी शिक्षा हमें जीवन में सुखी होने में बहुत सहायता करती है।",
-              gj: "સાધુ-સાધ્વીજી ભગવંતો આપણા આત્માના ડૉક્ટર છે. તેમનો ઉપદેશ આપણને જીવનમાં સુખી થવામાં ઘણી મદદ કરે છે.",
+              en: "Sadhu-Sadhviji Bhagwant are like doctors of our soul. Their teachings help us live a happier life.",
+              hi: "साधु-साध्वीजी भगवंत हमारी आत्मा के चिकित्सक के समान होते हैं। उनकी शिक्षाएँ हमें अपने जीवन में खुश रहने में बहुत मदद करती हैं।",
+              gj: "સાધુ-સાધ્વીજી ભગવંતો આપણા આત્માના ડૉક્ટર જેવા હોય છે. તેમનું આપેલું જ્ઞાન આપણને આપણા જીવનમાં ખુશ રહેવામાં ઘણી મદદ કરે છે.",
             },
           },
           {
             image: "types/satsang/5.jpg",
             text: {
               en: "We should not be afraid to go near them.",
-              hi: "हमें उनके पास जाने से डरना नहीं चाहिए।",
-              gj: "આપણે તેમની પાસે જવાથી ડરવું ન જોઈએ.",
+              hi: "हमें उनके पास जाने से डरना नहीं चाहिए। ",
+              gj: "આપણે તેમની પાસે જતાં ડરવું ન જોઈએ.",
             },
           },
           {
@@ -228,6 +230,7 @@ var SITE_DATA = {
           },
           {
             image: "types/purity/4.jpg",
+
             text: {
               en: "He never misbehaves with a person of the opposite gender and does not watch inappropriate content on TV or mobile devices.",
               hi: "वह कभी विपरीत लिंग के व्यक्ति के साथ अनुचित व्यवहार नहीं करता और टीवी या मोबाइल पर अनुचित सामग्री नहीं देखता।",
