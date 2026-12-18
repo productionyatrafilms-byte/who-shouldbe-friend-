@@ -6,7 +6,7 @@
  * Structure
  *   every text is a plain string per language. A "\n" inside a string starts a new line (use it only where you want a break).
  *   titles            : the LAST WORD of a title is shown in the yellow accent colour automatically
- *   slides            : { image: path under assets/images (or null = slide is skipped), text: {en, hi, gj} }
+ *   slides            : { image: name of the slide (or null = slide is skipped); the slide plays assets/videos/<same path>.mp4, text: {en, hi, gj} }
  * To add a slide, put the image in its folder and add an entry here.
  */
 var SITE_DATA = {

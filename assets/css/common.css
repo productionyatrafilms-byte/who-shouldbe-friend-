@@ -311,6 +311,21 @@ button { border: 0; padding: 0; background: none; font: inherit; color: inherit;
 
 .slide-image-fit { width: 100%; }
 
+/* slide videos fill the whole box, cropped to fit (no bars) */
+.slide-video {
+    flex: none;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.who-image-box .slide-video {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
 .text-box {
     position: absolute;
     left: 57.3438%;

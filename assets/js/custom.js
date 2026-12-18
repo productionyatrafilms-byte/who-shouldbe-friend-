@@ -80,10 +80,13 @@ function createPanelSlider(panel) {
         controller: {}
     });
     // swiper sound on every slide change (arrow buttons, keys and swipes)
-    image.on("slideChange", function () { playSound(swiperAudio); });
+    image.on("slideChange", function () { playSound(swiperAudio); syncPanelVideos(); });
+    // the type pages switch panels / views by class: re-check which video should play
+    new MutationObserver(syncPanelVideos).observe(document.querySelector(".stage"), { attributes: true, attributeFilter: ["class"], subtree: true });
 
     image.controller.control = text;
     text.controller.control = image;
+    syncPanelVideos();
     return { image: image, text: text };
 }
 
@@ -187,6 +190,37 @@ function renderData(root) {
         var path = dataGet(el.getAttribute("data-image"));
         if (path) { el.setAttribute("src", "./assets/images/" + path); }
     });
+    // slides play the video that has the same path and name as their image (who/1.jpg -> videos/who/1.mp4)
+    root.querySelectorAll("[data-video]").forEach(function (el) {
+        var path = dataGet(el.getAttribute("data-video"));
+        if (path) { el.setAttribute("src", videoPath(path)); }
+    });
+}
+
+function videoPath(imagePath) {
+    return "./assets/videos/" + imagePath.replace(/\.[^.]+$/, ".mp4");
+}
+
+// only the video on screen plays: the active slide of the visible panel (preload auto), the others stay paused (preload none)
+function syncPanelVideos() {
+    var stage = document.querySelector(".stage");
+    var detailOnly = !!document.querySelector('[data-panels="types"]');
+    var visible = !detailOnly || stage.classList.contains("is-detail");
+    document.querySelectorAll(".slide-panel").forEach(function (panel) {
+        var swiperEl = panel.querySelector(".image-swiper");
+        var index = swiperEl && swiperEl.swiper ? swiperEl.swiper.activeIndex : 0;
+        var panelOn = visible && panel.classList.contains("is-active");
+        panel.querySelectorAll(".slide-video").forEach(function (video, n) {
+            if (panelOn && n === index) {
+                video.preload = "auto";
+                var playing = video.play();
+                if (playing && playing.catch) { playing.catch(function () {}); }
+            } else {
+                video.pause();
+                video.preload = "none";
+            }
+        });
+    });
 }
 
 // wide photos fill the box by width x 126%; images already shaped like the box are shown at 100%
@@ -215,7 +249,7 @@ function buildPanels(container) {
         var images = "";
         var texts = "";
         slides.forEach(function (s) {
-            images += '<div class="swiper-slide"><img class="slide-image" src="./assets/images/' + s.image + '" alt=""></div>';
+            images += '<div class="swiper-slide"><video class="slide-video" src="' + videoPath(s.image) + '" muted loop playsinline preload="none"></video></div>';
             texts += '<div class="swiper-slide"><p class="slide-text' + (p.center ? " slide-text-center" : "") + '">' + dataText(s.text) + "</p></div>";
         });
         html += '<div class="slide-panel' + (n === 0 ? " is-active" : "") + '" aria-label="' + dataEsc(p.label) + '">' +
@@ -223,7 +257,6 @@ function buildPanels(container) {
             '<div class="text-box"><div class="swiper text-swiper"><div class="swiper-wrapper">' + texts + "</div></div></div></div>";
     });
     container.innerHTML = html;
-    container.querySelectorAll(".slide-image").forEach(fitSlideImage);
     val(sessionStorage.getItem("lang") || "English");
 }
 
