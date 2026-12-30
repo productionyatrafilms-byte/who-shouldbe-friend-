@@ -52,7 +52,7 @@ var SITE_DATA = {
     text: {
       en: "We are shaped by the company we keep. When we are surrounded by good company, we thrive in all areas of life, while bad company leads to failure",
       hi: "हमारा जीवन हमारी संगति से आकार लेता है। जब हम अच्छी संगति में रहते हैं, तो जीवन के सभी क्षेत्रों में प्रगति करते हैं, जबकि बुरी संगति असफलता की ओर ले जाती है।",
-      gj: "સંગત આકાર આપે છે. જ્યારે આપણે સારી સંગતમાં રહીએ છીએ, ત્યારે જીવનના તમામ ક્ષેત્રોમાં પ્રગતિ કરીએ છીએ, જ્યારે ખરાબ સંગત નિષ્ફળતા તરફ દોરી જાય છે.",
+      gj: "આપણા જીવનને આપણી સંગત આકાર આપે છે. જ્યારે આપણે સારી સંગતમાં રહીએ છીએ, ત્યારે જીવનના તમામ ક્ષેત્રોમાં પ્રગતિ કરીએ છીએ, જ્યારે ખરાબ સંગત નિષ્ફળતા તરફ દોરી જાય છે.",
     },
   },
   types: {
@@ -79,7 +79,7 @@ var SITE_DATA = {
           {
             image: "types/service/1.jpg",
             text: {
-              en: "One who never gets tired of doing Seva ( service)",
+              en: "One who never gets tired of doing Seva (service)",
               hi: "ऐसा मित्र, जो कभी भी दूसरों की सेवा करते नहीं थकता।",
               gj: "જે બીજાની સેવા કરવામાં ક્યારેય થાકતો નથી.",
             },
@@ -152,8 +152,8 @@ var SITE_DATA = {
             image: "types/satsang/2.jpg",
             text: {
               en: "Satsang can change our life to a great extent.",
-              hi: "सत्संग हमारे जीवन को बहुत हद तक बदल सकता है।",
-              gj: "સત્સંગ આપણા જીવનને ઘણા અંશે બદલી શકે છે.",
+              hi: "सत्संग हमारे जीवन को काफी हद तक बदल सकता है।",
+              gj: "સત્સંગ આપણા જીવનમાં ઘણો બદલાવ લાવી શકે છે.",
             },
           },
           {
